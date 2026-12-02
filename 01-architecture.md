@@ -1,5 +1,3 @@
-BU-SEN 209 – SECOND ASSIGNMENT
-
 MEMBER ONE: ARCHITECTURAL LAYERS AND STEPS
 
 1. Determine the Architectural Layer and Step
