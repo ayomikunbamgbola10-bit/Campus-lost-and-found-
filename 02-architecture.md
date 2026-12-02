@@ -1,4 +1,4 @@
-1.  Shape of the System
+  Shape of the System
 
 The Campus Lost-and-Found System will be developed as a web application. Students will be able to access the system through a web browser on their phones or computers.
 
@@ -6,7 +6,7 @@ The system will allow students to report lost items, report found items, and sea
 
 A web application is suitable for this project because it is accessible on different devices without requiring users to install an application. It will also be easier for the team to maintain and update the system from one central location.
 
-2. Database Decision and Hosting
+ Database Decision and Hosting
 
 The system will use PostgreSQL as its database. PostgreSQL is a relational database management system that will store and organize information about users, lost items, found items, and item reports.
 
@@ -16,7 +16,7 @@ The database will be hosted using Supabase. Supabase provides a managed PostgreS
 
 This decision is suitable for the project because PostgreSQL is reliable and supports structured data, while Supabase makes database hosting and management easier for the team.
 
-3. What to Buy and What to Build
+. what to Buy and What to Build
 
 The team will build the main features of the Campus Lost-and-Found System and use existing tools and services where necessary.
 
