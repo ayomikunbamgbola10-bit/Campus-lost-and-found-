@@ -1,4 +1,4 @@
-1. Shape of the System
+1. 1. Shape of the System
 
 The Campus Lost-and-Found System will be developed as a web application. Students will be able to access the system through a web browser on their phones or computers.
 
